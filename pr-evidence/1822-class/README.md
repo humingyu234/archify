@@ -8,3 +8,11 @@
 - The Viewer toolbar shows the shared comparison conditions: Classic preset, Still, 100% zoom.
 
 Before and after use the same input and page state. The candidate changes Class connector corners to 12px, uses the shared pill label plate, and adds the hierarchy-bus junction dot.
+
+## Sketch junction fix
+
+- Before: `f9463cde` (the shared Sketch surface before the junction fix)
+- After: `a2bb4e78`
+- Input: `archify/examples/payments.class.json`, rendered with the repository CLI and switched to Sketch in Microsoft Edge at 1440×900.
+- Class hierarchy-bus paths keep their authored geometry in Sketch mode, so their junction dots must stay at the rendered position. The comparison shows the dot before the fix at y=184 and after the fix at y=192; the tree control still moves its dots with redrawn routes.
+- Regression coverage: `test/hand-drawn-presets-browser.test.mjs` checks that the Class bus dots stay fixed while Tree junction dots still move.
