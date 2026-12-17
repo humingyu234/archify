@@ -12,7 +12,7 @@ Before and after use the same input and page state. The candidate changes Class 
 ## Sketch junction fix
 
 - Before: `f9463cde` (the shared Sketch surface before the junction fix)
-- After: `d5206328` (includes the dev sync; the `payments.class.json` output is byte-identical to `a2bb4e78`)
+- After: `b84c2432` (includes the dev sync and hierarchy-bus fallback fix; the `payments.class.json` output is byte-identical to `a2bb4e78`)
 - Input: `archify/examples/payments.class.json`, rendered with the repository CLI and switched to Sketch in Microsoft Edge at 1440×900.
 - Class hierarchy-bus paths keep their authored geometry in Sketch mode, so their junction dots must stay at the rendered position. The comparison shows the dot before the fix at y=184 and after the fix at y=192; the tree control still moves its dots with redrawn routes.
 - Regression coverage: `test/hand-drawn-presets-browser.test.mjs` checks that the Class bus dots stay fixed while Tree junction dots still move.
